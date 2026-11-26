@@ -1,0 +1,37 @@
+# Environment & Secrets (NEVER COMMIT API KEYS)
+.env
+*.env
+.env.*
+!.env.example
+
+# Python virtual environment & cache
+venv/
+backend/venv/
+__pycache__/
+backend/app/__pycache__/
+backend/app/*/__pycache__/
+*.pyc
+*.pyo
+
+# Vector database & uploaded test files
+chroma_db/
+backend/chroma_db/
+uploads/
+backend/uploads/
+test_chroma/
+*.log
+
+# Node & Frontend build outputs
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
